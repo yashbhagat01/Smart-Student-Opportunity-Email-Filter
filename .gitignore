@@ -1,0 +1,11 @@
+# Google authentication credentials
+credentials.json
+token.json
+token.pickle
+
+# Environment variables
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
